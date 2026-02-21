@@ -1,0 +1,122 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingBottom="@dimen/activity_vertical_margin"
+    android:paddingLeft="@dimen/activity_horizontal_margin"
+    android:paddingRight="@dimen/activity_horizontal_margin"
+    android:paddingTop="@dimen/activity_vertical_margin"
+    tools:context="com.example.luthfiutsmalam.MainActivity" >
+
+	 <!-- 1. Plat Nomor Input -->
+    <TextView
+        android:id="@+id/tv_plat_nomor_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Plat Nomor"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/et_plat_nomor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_plat_nomor_label"
+        android:inputType="textCapCharacters" />
+
+    <!-- 2. Nama Pemilik Input -->
+    <TextView
+        android:id="@+id/tv_nama_pemilik_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_plat_nomor"
+        android:layout_marginTop="16dp"
+        android:text="Nama Pemilik"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/et_nama_pemilik"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_nama_pemilik_label"
+        android:inputType="textCapWords" />
+
+    <!-- 3. Jenis Kendaraan Radio Group -->
+    <TextView
+        android:id="@+id/tv_jenis_kendaraan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/et_nama_pemilik"
+        android:layout_marginTop="16dp"
+        android:text="Jenis Kendaraan"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/rg_jenis_kendaraan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_jenis_kendaraan"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rb_roda_dua"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Roda Dua" />
+
+        <RadioButton
+            android:id="@+id/rb_roda_empat"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Roda Empat" />
+    </RadioGroup>
+
+    <!-- 4. Total Pajak Output -->
+    <TextView
+        android:id="@+id/tv_total_pajak_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/rg_jenis_kendaraan"
+        android:layout_marginTop="16dp"
+        android:text="Total Pajak"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Hasil Perhitungan ditampilkan di sini (TextView) -->
+
+    <TextView
+        android:id="@+id/tv_total_pajak_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_total_pajak_label"
+        android:text="Hasil Perhitungan"
+        android:textColor="@android:color/black"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- 5. Tombol Aksi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_total_pajak_result"
+        android:layout_marginTop="32dp"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal">
+
+        <Button
+            android:id="@+id/btn_hitung"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HITUNG"
+            android:layout_marginEnd="16dp" />
+
+        <Button
+            android:id="@+id/btn_clear"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CLEAR" />
+    </LinearLayout>
+
+</RelativeLayout>
